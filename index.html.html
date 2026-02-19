@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Para Ti ❤️</title>
+    <style>
+        body {
+            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+            font-family: Arial, sans-serif;
+            text-align: center;
+            color: #333;
+            padding: 40px;
+        }
+
+        .carta {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            max-width: 600px;
+            margin: auto;
+        }
+
+        img {
+            width: 100%;
+            border-radius: 10px;
+            margin-top: 15px;
+        }
+
+        h1, h2 {
+            color: #e91e63;
+        }
+
+        button {
+            padding: 10px 25px;
+            font-size: 18px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .si {
+            background: #4CAF50;
+            color: white;
+        }
+
+        .no {
+            background: #f44336;
+            color: white;
+            position: absolute;
+        }
+
+        /* Imagen que aparece al decir SÍ */
+        #imagenSi {
+            display: none;
+            margin-top: 20px;
+            width: 100%;
+            border-radius: 12px;
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="carta">
+
+    <h1>Para mi niña preciosa ❤️</h1>
+
+    <p>
+        Yulieth,<br><br>
+        Espero que en el día de hoy te vaya súper, súper bien, te deseo siempre lo mejor.
+    </p>
+
+    <p>
+        Gracias por estar. Gracias por existir. Gracias por ser.
+    </p>
+
+    <p>
+        ⛧°. ⋆༺☾𖤓༻⋆. °⛧ Te adoro — 💖
+        no con la exageración del mundo,
+        sino con la gravedad secreta de mi extraña forma de ser.
+        te abrazo con la noche, todos los dias.
+    </p>
+
+    <p>
+        Y si ahora pudiera elegir un destino,
+        sería el porvenir tu hermosa alma y abrazarla,
+        sería el instante humilde
+        de rodearte con mis brazos
+        y que el universo, por un momento,
+        carezca de importancia. Cada momento contigo es un recuerdo que guardo en el corazón,
+        te amo más de lo que las palabras pueden explicar. ⛧°. ⋆༺☾𖤓༻⋆. °⛧
+    </p>
+
+    <img src="https://tse3.mm.bing.net/th/id/OIP.99TQBVp79eJnv-mEZjpbtwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3">
+
+    <p>
+        No quiero que estes molesta conmigo :c
+</p>
+
+<img src="https://media.tenor.com/bfgjTc0DxiIAAAAM/sad-emoji.gif">
+    <hr style="margin:20px 0;">
+
+    </p>
+
+    <hr style="margin:20px 0;">
+
+    <h2>¿Me amarías aun sabiendo que soy un cilantrico 🌿?</h2>
+
+    <div style="position:relative; height:100px; margin-top:20px;">
+
+        <button class="si" onclick="respuestaSi()">
+            ❤️ SÍ
+        </button>
+
+        <button id="btnNo" class="no"
+            onmouseover="moverNo()"
+            style="left:200px;">
+            ❌ NO
+        </button>
+
+    </div>
+
+    <p id="mensajeFinal"
+       style="font-size:20px; color:#e91e63; margin-top:15px;">
+    </p>
+
+    <!-- IMAGEN QUE APARECE CUANDO DICE SÍ -->
+    <img id="imagenSi"
+         src="https://i.pinimg.com/originals/f7/68/2d/f7682d5b6bb62d67d6ee11e445549988.jpg"
+         alt="Nuestra imagen especial">
+
+    <!-- Si Pinterest no carga, descarga la imagen y usa esto:
+    <img id="imagenSi" src="imagen.jpg" alt="Nuestra imagen especial">
+    -->
+
+</div>
+
+<script>
+
+    function respuestaSi() {
+        document.getElementById("mensajeFinal").innerHTML =
+            "Sabía que dirías que sí ❤️ 𝓘 𝓵𝓸𝓿𝓮 𝔂𝓸𝓾!";
+
+        var img = document.getElementById("imagenSi");
+        img.style.display = "block";
+
+        setTimeout(function() {
+            img.style.opacity = "1";
+        }, 100);
+    }
+
+    function moverNo() {
+        var boton = document.getElementById("btnNo");
+        var x = Math.random() * 250;
+        var y = Math.random() * 60;
+
+        boton.style.left = x + "px";
+        boton.style.top = y + "px";
+    }
+
+</script>
+
+</body>
+</html>
+
+               
